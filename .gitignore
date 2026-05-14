@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs (the script writes to ~/Library/Logs/macos-cleanup or %LOCALAPPDATA% —
+# but in case anyone runs from inside the repo with a redirected log path)
+*.log
+logs/
