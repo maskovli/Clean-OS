@@ -219,8 +219,10 @@ human_bytes() {
 # du to bytes (works for files and dirs, returns 0 on miss)
 du_bytes() {
   local p="$1"
+  local out
   if [[ -e "$p" ]]; then
-    /usr/bin/du -sk "$p" 2>/dev/null | awk '{print $1*1024}'
+    out=$(/usr/bin/du -sk "$p" 2>/dev/null | awk '{print $1*1024}')
+    echo "${out:-0}"
   else
     echo 0
   fi
